@@ -21,8 +21,8 @@ export async function generateMetadata(): Promise<Metadata> {
       images: [
         {
           url: `${baseUrl}/images/OGP.jpg`,
-          width: 1200,
-          height: 630,
+          width: 1217,
+          height: 647,
           alt: "麓山高原豚チャーシューの盛り付け写真",
           type: "image/jpeg",
         },
@@ -36,7 +36,14 @@ export async function generateMetadata(): Promise<Metadata> {
       creator: "@aizu_brand_kan",
       title,
       description,
-      images: [`${baseUrl}/images/OGP.jpg`],
+      images: [
+        {
+          url: `${baseUrl}/images/OGP.jpg`,
+          alt: "麓山高原豚チャーシューの盛り付け写真",
+          width: 1217,
+          height: 647,
+        },
+      ],
     },
     robots: {
       index: true,
