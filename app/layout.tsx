@@ -62,7 +62,7 @@ export default function RootLayout({
         <MetaPixel />
         <OutboundClickTracker />
         {children}
-      </body>
+      <script src="/official-shop.js" defer /></body>
     </html>
   )
 }
