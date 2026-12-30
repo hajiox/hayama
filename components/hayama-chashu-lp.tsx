@@ -142,57 +142,19 @@ export default function HayamaChashuLP() {
         </div>
       </section>
 
-      {/* 信頼指標バー */}
+      {/* 関連商品 */}
       <section className="bg-rose-50 py-8">
-        <div className="container mx-auto px-4">
-          <p className="text-center text-base md:text-lg font-semibold text-gray-800 mb-6 font-sans">
-            会津ブランド館のチャーシュー。ご評価頂きありがとうございます。
+        <div className="container mx-auto max-w-3xl px-4 text-center font-sans text-gray-800">
+          <h2 className="text-xl md:text-2xl font-bold mb-4">会津ブランド館のチャーシューシリーズ</h2>
+          <p className="leading-relaxed text-balance">
+            2027年出荷分から、会津ブランド館のチャーシューはすべて国産豚バラ肉を使用します。
           </p>
-
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
-            <Image
-              src="/images/rakuten-rank-1-item1.jpg"
-              alt="楽天ランキング1位獲得"
-              width={210}
-              height={120}
-              className="rounded border bg-white w-full h-auto object-contain"
-            />
-            <Image
-              src="/images/rakuten-rank-1-item2.jpg"
-              alt="楽天ランキング1位獲得"
-              width={210}
-              height={120}
-              className="rounded border bg-white w-full h-auto object-contain"
-            />
-            <Image
-              src="/images/rakuten-rank-1-item3.jpg"
-              alt="楽天ランキング1位獲得"
-              width={210}
-              height={120}
-              className="rounded border bg-white w-full h-auto object-contain"
-            />
-            <Image
-              src="/images/yahoo-rank-1-item1.jpg"
-              alt="Yahoo!ショッピングカテゴリランキング1位獲得"
-              width={210}
-              height={120}
-              className="rounded border bg-white w-full h-auto object-contain"
-            />
-            <Image
-              src="/images/yahoo-rank-1-item2.jpg"
-              alt="Yahoo!ショッピングカテゴリランキング1位獲得"
-              width={210}
-              height={120}
-              className="rounded border bg-white w-full h-auto object-contain"
-            />
-            <Image
-              src="/images/yahoo-rank-2-item1.jpg"
-              alt="Yahoo!ショッピングカテゴリランキング2位入賞"
-              width={210}
-              height={120}
-              className="rounded border bg-white w-full h-auto object-contain"
-            />
-          </div>
+          <p className="mt-4 leading-relaxed text-balance">
+            冷凍にはスライス700gと訳あり800g、常温保存できるレトルトには極厚カット600g（8枚）と中厚切り380gがあります。
+          </p>
+          <p className="mt-4 text-sm text-gray-600">
+            2025年に楽天市場・Yahoo!ショッピングの各カテゴリでランクインしたのは、これらの商品の旧規格です。
+          </p>
         </div>
       </section>
 
